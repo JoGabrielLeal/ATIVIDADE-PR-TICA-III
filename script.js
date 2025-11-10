@@ -1,0 +1,1 @@
+console.log('Testando... a requisição poderia também ser feita por aqui.')
